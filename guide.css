@@ -1,0 +1,164 @@
+body{
+    margin:0;
+    background-color:#f4ebdc;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f6f2e6;
+    border-bottom: 2px solid #eae1d3;
+    padding-left: 4%;
+    padding-right: 4%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+header h2{
+    margin: 0;
+    font-style: italic;
+    padding-left: 10%;
+    color: #53413a;
+    margin-bottom: -2%;
+}
+header p{
+    font-size: 60%;
+    color:#756960;
+    display: block;
+    margin-bottom: -1%;
+}
+nav{
+    display: flex;
+    gap:18%;
+}
+nav a{
+    text-decoration: none;
+    color:#5b4c43;
+}
+
+.logout{
+    color:#5b4c43;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main{
+    padding-top: 5%;
+    padding-bottom: 5%;
+    padding-left: 10%;
+    padding-right:10% ;
+}
+.intro h1{
+    font-size: 300%;
+    font-style: italic;
+    color: #6e5f4c;
+    margin: 0;
+}
+.intro p{
+    color: #756960;
+    margin-top: 1%;
+}
+.guidelines{
+    display: flex;
+    gap:5%;
+    margin-top: 5%;
+    width: 100%;
+}
+.guidelines div{
+    width: 50%;
+    padding: 3%;
+    background-color: #fffbf0;
+    border: 2px solid #d9c8b4;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.guidelines h2{
+    font-style: italic;
+    color: #756960;
+    margin-top: 0;
+}
+.guidelines p{
+    color: #756960;
+}
+.notice{
+    display: flex;
+    align-items: center;
+    gap:2%;
+    background-color: #eddec8;
+    border-radius: 15px;
+    padding: 3%;
+    margin-top:3% ;
+    color: #6e5f4c;
+}
+.shield{
+    font-size: 250%;
+    font-weight: bold;
+    margin-bottom: 2%;
+}
+.notice h3{
+    margin: 0;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    border-top: 4px solid #ded0bf;
+    padding: 2%;
+    width:90%;
+    margin: auto;
+    margin-top: 8%;
+    align-items: center;
+    color: #6e5f4c;
+}
+footer div{
+    display: flex;
+    gap: 15px;
+    text-decoration: underline;
+    color: #756960;
+}
+footer a{
+    text-decoration: none;
+    color: #756960;
+}
+
+@media(max-width:600px){
+    header{
+        flex-direction: column;
+        text-align: center;
+        gap: 5%;
+        padding: 4%;
+    }
+    header h2{
+        padding-left: 0;
+    }
+    nav{
+        width: 100%;
+        justify-content: center;
+        gap: 5%;
+        flex-wrap: wrap;
+        margin-top: 2%;
+    }
+    .logout{
+        margin-top: 2%;
+    }
+    main{
+        padding: 4%;
+    }
+    .intro h1{
+        margin: 0;
+        margin-bottom: 3%;
+        padding: 0;
+        font-size: 250%;
+        line-height: 1.1;
+    }
+    .guidelines{
+        flex-direction: column;
+        gap: 3%;
+    }
+    .guidelines div{
+        width: 100%;
+        padding: 2%;
+        margin-bottom: 3%;
+    }
+
+}

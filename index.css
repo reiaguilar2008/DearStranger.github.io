@@ -1,0 +1,143 @@
+body {
+    background-color: #f4ebdc;
+}
+
+/*header*/
+header{
+    text-align: center;
+    padding-top: 2%;
+}
+header h2{
+    margin: 0;
+    font-style: italic;
+    color: #47321d;
+}
+header p{
+    font-size: 60%;
+    color: #47321d;
+}
+
+/*enter options*/
+.intro{
+    text-align: center;
+    margin-top: 4%;
+    color: #47321d;
+}
+.intro h1{
+    margin: 0;
+    font-style: italic;
+}
+.intro p{
+    margin: 0;
+    margin-bottom: 3%;
+}
+
+.or{
+    display: flex;
+    justify-content: center;
+    gap:5%;
+}
+/*writer option card*/
+.writer_box{
+    background-color: #fffbf0;
+    width:30%;
+    padding: 3%;
+    border-radius: 15px;
+    border: 2px solid #d9c8b4;
+}
+.writer_box h2{
+    margin: 0;
+    color: #47321d;
+}
+.writer_box p{
+    color: #47321d;
+}
+.writer_box a{
+    background-color: #8b6241;
+    color: white;
+    padding:2%;
+    border-radius: 8px;
+    display: inline-block;
+    text-decoration: none;
+}
+/*reader option card*/
+.reader_box{
+    background-color: #fffbf0;
+    width:30%;
+    padding: 3%;
+    border-radius: 15px;
+    border: 2px solid #d9c8b4;
+}
+.reader_box h2{
+    margin: 0;
+    color: #47321d;
+}
+.reader_box p{
+    color: #47321d;
+}
+.reader_box a{
+    background-color: #fffbf0;
+    color: #6e5f4c;
+    padding:2%;
+    border-radius: 8px;
+    display: inline-block;
+    border: 1px solid #6e5f4c;
+}
+
+small{
+    display: block;
+    padding-top: 2%;
+    font-size: 60%;
+    color:#8b6241;
+}
+
+
+/*footer*/
+footer{
+    display: flex;
+    justify-content: space-between;
+    border-top: 4px solid #ded0bf;
+    padding: 2%;
+    width:90%;
+    margin: auto;
+    margin-top: 8%;
+    align-items: center;
+    color: #6e5f4c;
+}
+footer div{
+    display: flex;
+    gap: 15px;
+    color: #756960;
+}
+footer a{
+    text-decoration: none;
+    color: #756960;
+}
+
+/*mobile ver*/
+@media (max-width: 600px){
+    header{
+        padding-top: 5%;
+    }
+    .intro{
+        margin-top: 5%;
+        padding-top: 0;
+        padding-bottom: 0;
+        margin-left: 3%;
+        padding-right: 3%;
+    }
+    .intro p{
+        margin-top: 3%;
+    }
+    .or{
+        flex-direction: column;
+        align-items: center;
+        gap:3%;
+    }
+    .writer_box, .reader_box{
+        width: 90%;
+        padding: 3%;
+        box-sizing: border-box;
+        margin-top: 3%;
+    }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inbox</title>
+    <link rel="stylesheet" href="inbox.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h2>Dear Stranger</h2>
+            <p>A PLACE FOR WORDS AND KINDNESS</p>
+        </div>
+        <nav>
+            <a href="desk.html">Desk</a>
+            <a href="diary.html">Diary</a>
+            <a href="published.html">Published</a>
+            <a>Inbox</a>
+        </nav>
+        <a class="logout" href="index.html">Log Out</a>
+    </header>
+
+    <main>
+        <div class="intro">
+            <h1>My Inbox</h1>
+            <p>Kind words from strangers</p>
+        </div>
+        <div class="inbox">
+            <div class="notif" id="notifications">
+                <p class="nonotif">Empty</p>
+                <div class="notes" hidden>
+                    <small>Your Letter</small>
+                    <span class="notifcount"></span>
+                    <p class="preview"></p>
+                </div>
+            </div>
+            <div class="inboxcontent">
+                <p id="selectLetter" class="noselected">No Letter Selected</p>
+                <div id="selectedLetter" hidden>
+                    <div class="lettercard">
+                        <small>YOUR LETTER</small>
+                        <h3>Dear Stranger</h3>
+                        <p id="letterBody"></p>
+                        <p id="replyCount"></p>
+                    </div>
+                    <div class="response" id="response">
+                        <div class="reply" hidden>
+                            <small class="replydate"></small>
+                            <h4 class="responder"></h4>
+                            <p class="replytext"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

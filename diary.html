@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diary</title>
+    <link rel="stylesheet" href="diary.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h2>Dear Stranger</h2>
+            <p>A PLACE FOR WORDS AND KINDNESS</p>
+        </div>
+        <nav>
+            <a href="desk.html">Desk</a>
+            <a href="diary.html">Diary</a>
+            <a href="published.html">Published</a>
+            <a href="inbox.html">Inbox</a>
+        </nav>
+        <a class="logout" href="index.html">Log Out</a>
+    </header>
+
+    <main>
+        <div id="diaryList" class="diarylist">
+            <div class="intro">
+                <h1>My Diary</h1>
+                <p>Only you can see these pages</p>
+            </div>
+            <div class="diarynotes">
+                <div class="entries">
+                    <p class="noentries">No Diary entries yet</p>
+                    <div class="entry" hidden>
+                        <p class="date"></p>
+                        <div class="entrytext">
+                            <h3></h3>
+                            <p></p>
+                        </div>
+                        <a onclick="openEntry()">Open</a>
+                    </div>
+                
+                </div>
+                <div class="diaryoptions">
+                    <label for="search">Search my pages</label>
+                    <input type="search" id="search" placeholder="Search Diary...">
+                    <button>🔍︎</button>
+                </div>
+            </div>
+        </div>
+        <div id="readEntry" class="readentry">
+            <p id="entryDate"></p>
+            <h2 id="entryTitle"></h2>
+            <p id="entryBody"></p>
+            <button onclick="backToDiary()">↩</button>
+        </div>
+    </main>
+</body>
+</html>

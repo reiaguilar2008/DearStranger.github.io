@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Desk</title>
+    <link rel="stylesheet" href="desk.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h2>Dear Stranger</h2>
+            <p>A PLACE FOR WORDS AND KINDNESS</p>
+        </div>
+        <nav>
+            <a href="desk.html">Desk</a>
+            <a href="diary.html">Diary</a>
+            <a href="published.html">Published</a>
+            <a>Inbox</a>
+        </nav>
+        <a class="logout" href="index.html">Log Out</a>
+    </header>
+    <main>
+        <div id="desk" class="desk">
+            <div class="welcome">
+                <h1>Hello,<span id="penName"></span></h1> <!--insert pen name for backend-->
+                <p>What's on your mind today?</p>
+            </div>
+
+            <div class="card">
+                <div class="startwriting" onclick="startWriting()">
+                    <a class="pen">🖋</a>
+                    <a class="start">Start Writing</a>
+                </div>
+                <div class="stats">
+                    <div>
+                        <h2 id="diaryCount">0</h2> <!--filler for backend-->
+                        <p>Diary Entries</p>
+                    </div>
+                    <div>
+                        <h2 id="publishedCount">0</h2> <!--filler for backend-->
+                        <p>Published Letters</p>
+                    </div>
+                    <div>
+                        <h2 id="replyCount">0</h2> <!--filler for backend-->
+                        <p>Replies</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bottomsection">
+                <div class="recent">
+                    <h4>Recent replies</h4>
+                    <!--filler for backend-->
+                    <div id="recentReplies">
+                        <p class="noreplies">No replies yet.</p>
+                    </div>
+                </div>
+                <div class="lastentry">
+                    <!--for backend-->
+                    <p id="recentDiaryDate"></p>
+                    <h4>Last Diary Entry</h4>
+                    <h5 id="recentDiaryEntry"></h5>
+                    <p id="recentDiaryText">No entries yet.</p>
+                </div>
+            </div>
+        </div>
+            <div id="writeSection" class="writing">
+                <div class="paper">
+                    <h2 id="greeting">Dear </h2>
+                    <textarea id="letter" placeholder="Start writing..." maxlength="5000" oninput="countCharacters()"></textarea>
+                </div>
+                <div class="noteoptions">
+                    <label><input type="radio" name="privacy" value="private" onclick="privateNote()">Keep private<p>Save to Diary</p></label>
+                    <label><input type="radio" name="privacy" value="public" onclick="publicNote()">Share with the Gazette<p>Make public</p></label>
+                    <p>Please do not include real names, addresses, or anything that could identify you or others.></p>
+                    <small id="charCount">0/5000</small>
+                    <button>Stamp &amp Send</button>
+                </div>
+                <button type="button" class="back" onclick="backToDesk()">↩</button>
+            </div>
+        <footer>
+            <p>Be kind. Be gentle. Someone is reading.</p>
+            <div>
+                <a href="guide.html">
+                    Guidelines
+                </a>
+            </div>
+        </footer>
+        
+    </main>
+
+<script src="desk.js"></script>
+</body>
+</html>

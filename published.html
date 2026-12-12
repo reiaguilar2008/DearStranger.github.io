@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Published</title>
+    <link rel="stylesheet" href="published.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h2>Dear Stranger</h2>
+            <p>A PLACE FOR WORDS AND KINDNESS</p>
+        </div>
+        <nav>
+            <a href="desk.html">Desk</a>
+            <a href="diary.html">Diary</a>
+            <a href="published.html">Published</a>
+            <a>Inbox</a>
+        </nav>
+        <a class="logout" href="index.html">Log Out</a>
+    </header>
+    <main>
+        <div id="letterList" class="letterlist">
+            <div class="intro">
+                <h1>My Published Letters</h1>
+                <p>Letters you've shared with the world.</p>
+            </div>
+            <div class="letters" id="letters">
+                <p class="noletters">No letters yet</p>
+                <div class="letter" hidden>
+                    <div class="lettercard">
+                        <h4>Dear Stranger</h4>
+                        <p class="lettertext"></p>
+                        <p class="replycount"></p>
+                        <a class="readletter" onclick="openLetter()">Read</a>
+                    </div>
+                    <small>A LETTER FROM A WRITER</small>
+                    <h4>Dear Stranger</h4>
+                    <p class="lettertext"></p>
+                    <p class="replycount"></p>
+                    <a class="readletter" onclick="openLetter()">Read</a>
+                    <div class="letter status">
+                        <span class="status pending">Pending Review</span>
+                        <a>View replies</a>
+                        <a>Withdraw letter</a>
+                    </div>
+                </div>
+                
+            </div>
+
+            <div id="readLetter" class="readingletter">
+                <h2>Dear Stranger</h2>
+                <p id="fullLetter"></p>
+                <button type="button" onclick="backToLetters()">↩</button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

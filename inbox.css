@@ -1,0 +1,153 @@
+body{
+    margin:0;
+    background-color:#f4ebdc;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f6f2e6;
+    border-bottom: 2px solid #eae1d3;
+    padding-left: 4%;
+    padding-right: 4%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+header h2{
+    margin: 0;
+    font-style: italic;
+    padding-left: 10%;
+    color: #53413a;
+    margin-bottom: -2%;
+}
+header p{
+    font-size: 60%;
+    color:#756960;
+    display: block;
+    margin-bottom: -1%;
+}
+nav{
+    display: flex;
+    gap:18%;
+}
+nav a{
+    text-decoration: none;
+    color:#5b4c43;
+}
+
+.logout{
+    color:#5b4c43;
+    text-decoration: none;
+}
+
+main{
+    padding:5%;
+}
+.intro h1{
+    font-size: 300%;
+    font-style: italic;
+    color: #6e5f4c;
+    margin: 0;
+}
+.intro p{
+    color: #756960;
+    margin-top: 1%;
+}
+.inbox{
+    display: flex;
+    background-color: #fffbf0;
+    border: 2px solid #ddcdba;
+    min-height: 500px;
+}
+.notif{
+    width:30%;
+    border-right: 2px solid #ddcdba;
+}
+.notes{
+    padding: 5%;
+    border-bottom: 2px solid #ddcdba;
+    color: #6e5f4c;
+}
+.notes p{
+    margin-bottom: 0;
+}
+.notifcount{
+    float: right;
+    background-color: #9b4a3f;
+    color: white;
+    border-radius: 20px;
+    padding: 2%;
+}
+.notes.selected{
+    background-color: #e4d2b8;
+}
+.inboxcontent{
+    width: 70%;
+    padding: 3%;
+    box-sizing: border-box;
+    color: #6e5f4c;
+}
+.lettercard{
+    background-color: #fffbf0;
+    border: 2px solid #ddcdba;
+    padding: 3%;
+    margin-bottom: 3%;
+}
+.lettercard h3{
+    font-style: italic;
+    margin-bottom: 2%;
+}
+.lettercard small{
+    color: #756960;
+}
+.response{
+    border-left: 3px solid #8b6241;
+    padding: 3%;
+    margin-bottom: 2%;
+}
+.response small {
+    color: #756960;
+}
+.response p{
+    margin: 2%;
+}
+.nonotif{
+    padding: 5%;
+    font-style: italic;
+    color: #756960;
+}
+
+.noselected{
+    font-style: italic;
+    color: #756960;
+}
+
+@media(max-width:600px){
+    header{
+        flex-direction: column;
+        text-align: center;
+        gap: 5%;
+        padding: 4%;
+    }
+    header h2{
+        padding-left: 0;
+    }
+    nav{
+        width: 100%;
+        justify-content: center;
+        gap: 5%;
+        flex-wrap: wrap;
+        margin-top: 2%;
+    }
+    .logout{
+        margin-top: 2%;
+    }
+    .notes{
+        overflow-wrap: break-word;
+        font-size: 90%;
+    }
+    .lettercard, .response{
+        overflow-wrap: break-word;
+    }
+}
